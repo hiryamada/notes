@@ -3,6 +3,8 @@
 
 https://learn.microsoft.com/ja-jp/training/courses/ab-6008
 
+90分
+
 <!--
 2027/1/5(火) 15:00-16:30 1.5H
 
